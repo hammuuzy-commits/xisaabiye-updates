@@ -1,11 +1,11 @@
 {
-  "versionCode": 17,
-  "versionName": "1.9.1",
-  "notes": "Your monthly limit now counts only food, travel and luxury out of the box. Cash withdrawals and unrecognised payments no longer use it. Importing a backup now brings back your categories and limit choices. | Xadka bishu hadda wuxuu xisaabiyaa cunto, safar iyo raaxo oo keliya. Lacag la bixiyo iyo lacag aan la garanayn ma galaan. Soo celinta backup-ka hadda waxay soo celisaa qaybaha iyo doorashooyinkaaga. | حد الشهر يحسب الآن الطعام والسفر والكماليات فقط. السحب النقدي والمدفوعات غير المعروفة لا تدخل فيه. واستيراد النسخة الاحتياطية يعيد الآن تصنيفاتك واختياراتك.",
+  "versionCode": 18,
+  "versionName": "1.9.2",
+  "notes": "Tap any total: Spent, Received, Saved and every other total now opens its transactions, for today, a month or a year.; Taken from savings: Shown in red for every month and year. You can explain the emergency or delete it.; New name everywhere: Backups and files now use the Xisaabiye name.; Backup import: Brings back your categories and limit choices. | Taabo wadarta: Isticmaalay, Soo galay, Kaydiyay iyo wadar kasta hadda waxay furaan lacag-bixinadooda, maanta, bil ama sanad.; Kaydka laga qaaday: Waxa lagu muujiyaa casaan bil iyo sanad kasta. Waad sharxi kartaa xaaladda degdegga ama tirtiri kartaa.; Magac cusub meel kasta: Backup-ka iyo faylasha hadda waxay sitaan magaca Xisaabiye.; Soo celinta backup-ka: Waxay soo celisaa qaybahaaga iyo doorashooyinka xadka. | المس أي مجموع: المصروف والوارد والمُدّخر وكل مجموع آخر يفتح الآن معاملاته، لليوم أو الشهر أو السنة.; المسحوب من الادخار: يظهر بالأحمر لكل شهر وسنة، ويمكنك شرح الحالة الطارئة أو حذفه.; الاسم الجديد في كل مكان: النسخ الاحتياطية والملفات تحمل اسم Xisaabiye.; استيراد النسخة الاحتياطية: يعيد تصنيفاتك واختيارات الحد.",
   "notes_by_lang": {
-    "en": "Your monthly limit now counts only food, travel and luxury out of the box. Cash withdrawals and unrecognised payments no longer use it. Importing a backup now brings back your categories and limit choices.",
-    "so": "Xadka bishu hadda wuxuu xisaabiyaa cunto, safar iyo raaxo oo keliya. Lacag la bixiyo iyo lacag aan la garanayn ma galaan. Soo celinta backup-ka hadda waxay soo celisaa qaybaha iyo doorashooyinkaaga.",
-    "ar": "حد الشهر يحسب الآن الطعام والسفر والكماليات فقط. السحب النقدي والمدفوعات غير المعروفة لا تدخل فيه. واستيراد النسخة الاحتياطية يعيد الآن تصنيفاتك واختياراتك."
+    "en": "Tap any total: Spent, Received, Saved and every other total now opens its transactions, for today, a month or a year.\nTaken from savings: Shown in red for every month and year. You can explain the emergency or delete it.\nNew name everywhere: Backups and files now use the Xisaabiye name.\nBackup import: Brings back your categories and limit choices.",
+    "so": "Taabo wadarta: Isticmaalay, Soo galay, Kaydiyay iyo wadar kasta hadda waxay furaan lacag-bixinadooda, maanta, bil ama sanad.\nKaydka laga qaaday: Waxa lagu muujiyaa casaan bil iyo sanad kasta. Waad sharxi kartaa xaaladda degdegga ama tirtiri kartaa.\nMagac cusub meel kasta: Backup-ka iyo faylasha hadda waxay sitaan magaca Xisaabiye.\nSoo celinta backup-ka: Waxay soo celisaa qaybahaaga iyo doorashooyinka xadka.",
+    "ar": "المس أي مجموع: المصروف والوارد والمُدّخر وكل مجموع آخر يفتح الآن معاملاته، لليوم أو الشهر أو السنة.\nالمسحوب من الادخار: يظهر بالأحمر لكل شهر وسنة، ويمكنك شرح الحالة الطارئة أو حذفه.\nالاسم الجديد في كل مكان: النسخ الاحتياطية والملفات تحمل اسم Xisaabiye.\nاستيراد النسخة الاحتياطية: يعيد تصنيفاتك واختيارات الحد."
   },
-  "sha256": "35485f871e1c4ad6f667f6a4ee8cdbece530c4a1bed4f7a938f6ddeea9e2de52"
+  "sha256": "07d3d3180d6d9340d3cf2d7a717dbd00cc1e448610a7cce5c249f1d4db64c432"
 }
