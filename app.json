@@ -1,11 +1,11 @@
 {
-  "versionCode": 18,
-  "versionName": "1.9.2",
-  "notes": "Tap any total: Spent, Received, Saved and every other total now opens its transactions, for today, a month or a year.; Taken from savings: Shown in red for every month and year. You can explain the emergency or delete it.; New name everywhere: Backups and files now use the Xisaabiye name.; Backup import: Brings back your categories and limit choices. | Taabo wadarta: Isticmaalay, Soo galay, Kaydiyay iyo wadar kasta hadda waxay furaan lacag-bixinadooda, maanta, bil ama sanad.; Kaydka laga qaaday: Waxa lagu muujiyaa casaan bil iyo sanad kasta. Waad sharxi kartaa xaaladda degdegga ama tirtiri kartaa.; Magac cusub meel kasta: Backup-ka iyo faylasha hadda waxay sitaan magaca Xisaabiye.; Soo celinta backup-ka: Waxay soo celisaa qaybahaaga iyo doorashooyinka xadka. | المس أي مجموع: المصروف والوارد والمُدّخر وكل مجموع آخر يفتح الآن معاملاته، لليوم أو الشهر أو السنة.; المسحوب من الادخار: يظهر بالأحمر لكل شهر وسنة، ويمكنك شرح الحالة الطارئة أو حذفه.; الاسم الجديد في كل مكان: النسخ الاحتياطية والملفات تحمل اسم Xisaabiye.; استيراد النسخة الاحتياطية: يعيد تصنيفاتك واختيارات الحد.",
+  "versionCode": 19,
+  "versionName": "1.9.3",
+  "notes": "New activation keys: Xisaabiye asks to be activated once more. Make your key with the new Xisaabiye Keygen.; Old name removed: Nothing in the app uses the old name any more. | Furayaal cusub: Xisaabiye mar kale ayuu ku weydiinayaa furaha. Ku samee Xisaabiye Keygen-ka cusub.; Magacii hore waa la saaray: Waxba app-ka kuma jiraan magacii hore. | مفاتيح تفعيل جديدة: يطلب Xisaabiye التفعيل مرة أخرى. أنشئ مفتاحك بتطبيق Xisaabiye Keygen الجديد.; حُذف الاسم القديم: لم يعد في التطبيق أي أثر للاسم القديم.",
   "notes_by_lang": {
-    "en": "Tap any total: Spent, Received, Saved and every other total now opens its transactions, for today, a month or a year.\nTaken from savings: Shown in red for every month and year. You can explain the emergency or delete it.\nNew name everywhere: Backups and files now use the Xisaabiye name.\nBackup import: Brings back your categories and limit choices.",
-    "so": "Taabo wadarta: Isticmaalay, Soo galay, Kaydiyay iyo wadar kasta hadda waxay furaan lacag-bixinadooda, maanta, bil ama sanad.\nKaydka laga qaaday: Waxa lagu muujiyaa casaan bil iyo sanad kasta. Waad sharxi kartaa xaaladda degdegga ama tirtiri kartaa.\nMagac cusub meel kasta: Backup-ka iyo faylasha hadda waxay sitaan magaca Xisaabiye.\nSoo celinta backup-ka: Waxay soo celisaa qaybahaaga iyo doorashooyinka xadka.",
-    "ar": "المس أي مجموع: المصروف والوارد والمُدّخر وكل مجموع آخر يفتح الآن معاملاته، لليوم أو الشهر أو السنة.\nالمسحوب من الادخار: يظهر بالأحمر لكل شهر وسنة، ويمكنك شرح الحالة الطارئة أو حذفه.\nالاسم الجديد في كل مكان: النسخ الاحتياطية والملفات تحمل اسم Xisaabiye.\nاستيراد النسخة الاحتياطية: يعيد تصنيفاتك واختيارات الحد."
+    "en": "New activation keys: Xisaabiye asks to be activated once more. Make your key with the new Xisaabiye Keygen.\nOld name removed: Nothing in the app uses the old name any more.",
+    "so": "Furayaal cusub: Xisaabiye mar kale ayuu ku weydiinayaa furaha. Ku samee Xisaabiye Keygen-ka cusub.\nMagacii hore waa la saaray: Waxba app-ka kuma jiraan magacii hore.",
+    "ar": "مفاتيح تفعيل جديدة: يطلب Xisaabiye التفعيل مرة أخرى. أنشئ مفتاحك بتطبيق Xisaabiye Keygen الجديد.\nحُذف الاسم القديم: لم يعد في التطبيق أي أثر للاسم القديم."
   },
-  "sha256": "07d3d3180d6d9340d3cf2d7a717dbd00cc1e448610a7cce5c249f1d4db64c432"
+  "sha256": "e2c309cb9ab1574136e5fc44575e8e84c39062d6b215208ffe1aaf851eec9c96"
 }
