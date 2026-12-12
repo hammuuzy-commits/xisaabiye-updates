@@ -1,0 +1,11 @@
+{
+  "versionCode": 16,
+  "versionName": "1.9",
+  "notes": "New internal app name so Xisaabiye installs on every phone. Moving from the old app: Settings › Backup › Export there, then Import here. | Magac gudaha ah oo cusub si Xisaabiye ugu rakibmo telefoon kasta. Ka guurista app-kii hore: Dejinta › Kayd › Export halkaas, kadib Import halkan. | اسم داخلي جديد ليُثبَّت Xisaabiye على كل هاتف. للانتقال من التطبيق القديم: الإعدادات › النسخ الاحتياطي › تصدير هناك، ثم استيراد هنا.",
+  "notes_by_lang": {
+    "en": "New internal app name so Xisaabiye installs on every phone. Moving from the old app: Settings › Backup › Export there, then Import here.",
+    "so": "Magac gudaha ah oo cusub si Xisaabiye ugu rakibmo telefoon kasta. Ka guurista app-kii hore: Dejinta › Kayd › Export halkaas, kadib Import halkan.",
+    "ar": "اسم داخلي جديد ليُثبَّت Xisaabiye على كل هاتف. للانتقال من التطبيق القديم: الإعدادات › النسخ الاحتياطي › تصدير هناك، ثم استيراد هنا."
+  },
+  "sha256": "de66513ed9050c533acf0ef0753eb1607f8779f37d4ae494c46c6efe36c77a81"
+}
