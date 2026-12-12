@@ -1,1 +1,11 @@
-{"versionCode": 13, "versionName": "1.7.1", "notes": "In-app updates; All transactions button; People & places side in Activity.", "sha256": "7337c9dce2b89e75831c4883581b86f7d17ad2f4f1ae0686c39c9093ecd37b86"}
+{
+  "versionCode": 14,
+  "versionName": "1.7.2",
+  "notes": "What's new messages now come in English, Somali and Arabic. | Fariinta waxa cusub hadda waxay ku imanaysaa Ingiriis, Soomaali iyo Carabi. | رسالة «ما الجديد» صارت بالعربية والصومالية والإنجليزية.",
+  "notes_by_lang": {
+    "en": "What's new messages now come in English, Somali and Arabic.",
+    "so": "Fariinta waxa cusub hadda waxay ku imanaysaa Ingiriis, Soomaali iyo Carabi.",
+    "ar": "رسالة «ما الجديد» صارت بالعربية والصومالية والإنجليزية."
+  },
+  "sha256": "23a9f6f328a243d59d62fdf4dc4051e621e64eff656f370e7957d33cf8490af8"
+}
