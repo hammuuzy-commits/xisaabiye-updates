@@ -1,11 +1,11 @@
 {
-  "versionCode": 14,
-  "versionName": "1.7.2",
-  "notes": "What's new messages now come in English, Somali and Arabic. | Fariinta waxa cusub hadda waxay ku imanaysaa Ingiriis, Soomaali iyo Carabi. | رسالة «ما الجديد» صارت بالعربية والصومالية والإنجليزية.",
+  "versionCode": 15,
+  "versionName": "1.8",
+  "notes": "$100 pass-backs no longer count; one card per person for Zaad and eDahab; works on Android 8 and newer. | Lacagta $100 ee la isku celiyo hadda lama xisaabiyo; qof kasta hal kaar Zaad iyo eDahab; wuxuu ku shaqeeyaa Android 8 iyo wixii ka dambeeyay. | لم تعد مبالغ الـ100$ المُعادة تُحسب؛ بطاقة واحدة لكل شخص لزاد وإي دهب؛ يعمل على أندرويد 8 فما فوق.",
   "notes_by_lang": {
-    "en": "What's new messages now come in English, Somali and Arabic.",
-    "so": "Fariinta waxa cusub hadda waxay ku imanaysaa Ingiriis, Soomaali iyo Carabi.",
-    "ar": "رسالة «ما الجديد» صارت بالعربية والصومالية والإنجليزية."
+    "en": "$100 pass-backs no longer count; one card per person for Zaad and eDahab; works on Android 8 and newer.",
+    "so": "Lacagta $100 ee la isku celiyo hadda lama xisaabiyo; qof kasta hal kaar Zaad iyo eDahab; wuxuu ku shaqeeyaa Android 8 iyo wixii ka dambeeyay.",
+    "ar": "لم تعد مبالغ الـ100$ المُعادة تُحسب؛ بطاقة واحدة لكل شخص لزاد وإي دهب؛ يعمل على أندرويد 8 فما فوق."
   },
-  "sha256": "23a9f6f328a243d59d62fdf4dc4051e621e64eff656f370e7957d33cf8490af8"
+  "sha256": "c083ddf44c0eb390c4b2d4d6cb0ff2f4640c79e028fd3f824d6cab89b0eb9624"
 }
