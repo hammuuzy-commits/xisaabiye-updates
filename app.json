@@ -1,11 +1,11 @@
 {
-  "versionCode": 21,
-  "versionName": "1.9.5",
-  "notes": "Savings warning: A big red warning pops up when money leaves your savings, with a light vibration and no sound.; Not counted list: Every month and day now shows the payments left out of Received and Spent, so nothing is hidden.; Pass-backs both ways: Send $100 and get $105 back, and only the $5 counts. | Digniinta kaydka: Digniin weyn oo casaan ah ayaa soo baxda marka lacag kaydka laga qaado, gariir yar oo cod la'aan ah.; Liiska aan la xisaabin: Bil iyo maalin kasta hadda waxay muujisaa lacag-bixinada aan lagu darin Soo galay iyo La isticmaalay.; Celiska labada dhinac: U dir $100 oo hel $105, $5 keliya ayaa la xisaabiyaa. | تحذير الادخار: يظهر تحذير أحمر كبير عند سحب مال من ادخارك، مع اهتزاز خفيف دون صوت.; قائمة غير المحسوب: كل شهر ويوم يعرض الآن المعاملات غير الداخلة في الوارد والمصروف، فلا يختفي شيء.; الإرجاع في الاتجاهين: ترسل $100 وتستلم $105، فلا يُحسب إلا $5.",
+  "versionCode": 22,
+  "versionName": "1.9.6",
+  "notes": "Dahabshiil salary: Salary paid in through Dahabshiil now counts as received salary, including past months.; Counted once: If eDahab also sends a message for the same salary, it is not counted again. | Mushaharka Dahabshiil: Mushaharka Dahabshiil lagaaga soo shubo hadda waxa loo xisaabiyaa mushahar soo galay, xataa bilihii hore.; Hal mar: Haddii eDahab uu isna fariin u soo diro isla mushaharkaas, mar labaad lama xisaabiyo. | راتب دهبشيل: الراتب الذي يصل عبر دهبشيل يُحسب الآن راتبًا واردًا، حتى للأشهر السابقة.; مرة واحدة: إذا أرسل إي دهب رسالة عن الراتب نفسه فلا يُحسب مرتين.",
   "notes_by_lang": {
-    "en": "Savings warning: A big red warning pops up when money leaves your savings, with a light vibration and no sound.\nNot counted list: Every month and day now shows the payments left out of Received and Spent, so nothing is hidden.\nPass-backs both ways: Send $100 and get $105 back, and only the $5 counts.",
-    "so": "Digniinta kaydka: Digniin weyn oo casaan ah ayaa soo baxda marka lacag kaydka laga qaado, gariir yar oo cod la'aan ah.\nLiiska aan la xisaabin: Bil iyo maalin kasta hadda waxay muujisaa lacag-bixinada aan lagu darin Soo galay iyo La isticmaalay.\nCeliska labada dhinac: U dir $100 oo hel $105, $5 keliya ayaa la xisaabiyaa.",
-    "ar": "تحذير الادخار: يظهر تحذير أحمر كبير عند سحب مال من ادخارك، مع اهتزاز خفيف دون صوت.\nقائمة غير المحسوب: كل شهر ويوم يعرض الآن المعاملات غير الداخلة في الوارد والمصروف، فلا يختفي شيء.\nالإرجاع في الاتجاهين: ترسل $100 وتستلم $105، فلا يُحسب إلا $5."
+    "en": "Dahabshiil salary: Salary paid in through Dahabshiil now counts as received salary, including past months.\nCounted once: If eDahab also sends a message for the same salary, it is not counted again.",
+    "so": "Mushaharka Dahabshiil: Mushaharka Dahabshiil lagaaga soo shubo hadda waxa loo xisaabiyaa mushahar soo galay, xataa bilihii hore.\nHal mar: Haddii eDahab uu isna fariin u soo diro isla mushaharkaas, mar labaad lama xisaabiyo.",
+    "ar": "راتب دهبشيل: الراتب الذي يصل عبر دهبشيل يُحسب الآن راتبًا واردًا، حتى للأشهر السابقة.\nمرة واحدة: إذا أرسل إي دهب رسالة عن الراتب نفسه فلا يُحسب مرتين."
   },
-  "sha256": "5bd8cb95205e81d1b1a3982cd262c8ea1a24cf5f46615281583f186544db854b"
+  "sha256": "f180e4da45eda18249a7fe4679dfebaaaa145806806508580d29c4934f7b0466"
 }
