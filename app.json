@@ -1,11 +1,11 @@
 {
-  "versionCode": 25,
-  "versionName": "2.1",
-  "notes": "Your salary, clearly marked: The eDahab message is now your salary, with This is my salary on. The Dahabshiil message for the same money is the copy, so it still counts once.; Every month: Turning on This is my salary remembers that amount from that number, so next month it is marked by itself.; Early salary: Salary that arrives on or after the 25th counts for the next month and shows Salary for that month. Change the day in Settings. | Mushaharkaaga oo cad: Fariinta eDahab hadda waa mushaharkaaga, Kani waa mushaharkayga oo shidan. Fariinta Dahabshiil ee isla lacagta waa nuqul, hal mar ayaana la xisaabiyaa.; Bil kasta: Marka aad shido Kani waa mushaharkayga, waxa la xasuustaa lacagtaas iyo lambarkaas, bisha xigtana iskeed ayaa loo calaamadeeyaa.; Mushaharka hore: Mushaharka yimaada 25-ka ama ka dib waxa loo xisaabiyaa bisha xigta. Maalinta ka beddel Dejinta. | راتبك بوضوح: رسالة إي دهب هي راتبك الآن، و«هذا راتبي» مفعَّل. ورسالة دهبشيل عن المال نفسه نسخة، فيُحسب مرة واحدة.; كل شهر: تفعيل «هذا راتبي» يحفظ ذلك المبلغ من ذلك الرقم، فيُعلَّم الشهر القادم تلقائيًا.; الراتب المبكر: الراتب الذي يصل في 25 أو بعده يُحسب للشهر القادم. غيّر اليوم من الإعدادات.",
+  "versionCode": 26,
+  "versionName": "2.1.1",
+  "notes": "Setup fix: A new phone that skips entering its own numbers no longer gets someone else's numbers. | Hagaajinta dejinta: Taleefan cusub oo aan galin lambarradiisa hadda ma helo lambarro qof kale. | إصلاح الإعداد: الهاتف الجديد الذي لا يُدخل أرقامه لم يعد يأخذ أرقام شخص آخر.",
   "notes_by_lang": {
-    "en": "Your salary, clearly marked: The eDahab message is now your salary, with This is my salary on. The Dahabshiil message for the same money is the copy, so it still counts once.\nEvery month: Turning on This is my salary remembers that amount from that number, so next month it is marked by itself.\nEarly salary: Salary that arrives on or after the 25th counts for the next month and shows Salary for that month. Change the day in Settings.",
-    "so": "Mushaharkaaga oo cad: Fariinta eDahab hadda waa mushaharkaaga, Kani waa mushaharkayga oo shidan. Fariinta Dahabshiil ee isla lacagta waa nuqul, hal mar ayaana la xisaabiyaa.\nBil kasta: Marka aad shido Kani waa mushaharkayga, waxa la xasuustaa lacagtaas iyo lambarkaas, bisha xigtana iskeed ayaa loo calaamadeeyaa.\nMushaharka hore: Mushaharka yimaada 25-ka ama ka dib waxa loo xisaabiyaa bisha xigta. Maalinta ka beddel Dejinta.",
-    "ar": "راتبك بوضوح: رسالة إي دهب هي راتبك الآن، و«هذا راتبي» مفعَّل. ورسالة دهبشيل عن المال نفسه نسخة، فيُحسب مرة واحدة.\nكل شهر: تفعيل «هذا راتبي» يحفظ ذلك المبلغ من ذلك الرقم، فيُعلَّم الشهر القادم تلقائيًا.\nالراتب المبكر: الراتب الذي يصل في 25 أو بعده يُحسب للشهر القادم. غيّر اليوم من الإعدادات."
+    "en": "Setup fix: A new phone that skips entering its own numbers no longer gets someone else's numbers.",
+    "so": "Hagaajinta dejinta: Taleefan cusub oo aan galin lambarradiisa hadda ma helo lambarro qof kale.",
+    "ar": "إصلاح الإعداد: الهاتف الجديد الذي لا يُدخل أرقامه لم يعد يأخذ أرقام شخص آخر."
   },
-  "sha256": "60df152a727de43c2f7794175bf2276770e272f9e859496a4de3eef74a4db060"
+  "sha256": "c305a5372db30f8fc1521855ac772b9e9faaf3dedee01696362f6cb08cc5ef07"
 }
