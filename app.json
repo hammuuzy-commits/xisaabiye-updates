@@ -1,11 +1,11 @@
 {
-  "versionCode": 26,
-  "versionName": "2.1.1",
-  "notes": "Setup fix: A new phone that skips entering its own numbers no longer gets someone else's numbers. | Hagaajinta dejinta: Taleefan cusub oo aan galin lambarradiisa hadda ma helo lambarro qof kale. | إصلاح الإعداد: الهاتف الجديد الذي لا يُدخل أرقامه لم يعد يأخذ أرقام شخص آخر.",
+  "versionCode": 27,
+  "versionName": "2.2",
+  "notes": "Start savings fresh: In Settings, count savings from this month only. Earlier months stay in History in grey but no longer count, and earlier borrowing is cleared.; Undo: Changed your mind? Undo fresh start puts everything back. | Kaydka ku bilow mar cusub: Dejinta, kaydka ka xisaabi bishan oo keliya. Bilihii hore Taariikhda ayay ku jiraan iyagoo cawlan, laakiin lama xisaabiyo, amaahdii horena waa la tirtiraa.; Ka noqo: Ka noqo bilowga cusub ayaa wax walba dib u celisa. | ابدأ الادخار من جديد: من الإعدادات، احسب الادخار من هذا الشهر فقط. تبقى الأشهر السابقة في السجل بالرمادي لكنها لا تُحسب، ويُمسح ما استُلف قبل ذلك.; التراجع: «تراجع عن البدء من جديد» يعيد كل شيء كما كان.",
   "notes_by_lang": {
-    "en": "Setup fix: A new phone that skips entering its own numbers no longer gets someone else's numbers.",
-    "so": "Hagaajinta dejinta: Taleefan cusub oo aan galin lambarradiisa hadda ma helo lambarro qof kale.",
-    "ar": "إصلاح الإعداد: الهاتف الجديد الذي لا يُدخل أرقامه لم يعد يأخذ أرقام شخص آخر."
+    "en": "Start savings fresh: In Settings, count savings from this month only. Earlier months stay in History in grey but no longer count, and earlier borrowing is cleared.\nUndo: Changed your mind? Undo fresh start puts everything back.",
+    "so": "Kaydka ku bilow mar cusub: Dejinta, kaydka ka xisaabi bishan oo keliya. Bilihii hore Taariikhda ayay ku jiraan iyagoo cawlan, laakiin lama xisaabiyo, amaahdii horena waa la tirtiraa.\nKa noqo: Ka noqo bilowga cusub ayaa wax walba dib u celisa.",
+    "ar": "ابدأ الادخار من جديد: من الإعدادات، احسب الادخار من هذا الشهر فقط. تبقى الأشهر السابقة في السجل بالرمادي لكنها لا تُحسب، ويُمسح ما استُلف قبل ذلك.\nالتراجع: «تراجع عن البدء من جديد» يعيد كل شيء كما كان."
   },
-  "sha256": "c305a5372db30f8fc1521855ac772b9e9faaf3dedee01696362f6cb08cc5ef07"
+  "sha256": "d8a71e72d52cbdc8d93a233f643122bc91551d621e1d746cc833fa6f341b3dd7"
 }
