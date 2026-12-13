@@ -1,11 +1,11 @@
 {
-  "versionCode": 19,
-  "versionName": "1.9.3",
-  "notes": "New activation keys: Xisaabiye asks to be activated once more. Make your key with the new Xisaabiye Keygen.; Old name removed: Nothing in the app uses the old name any more. | Furayaal cusub: Xisaabiye mar kale ayuu ku weydiinayaa furaha. Ku samee Xisaabiye Keygen-ka cusub.; Magacii hore waa la saaray: Waxba app-ka kuma jiraan magacii hore. | مفاتيح تفعيل جديدة: يطلب Xisaabiye التفعيل مرة أخرى. أنشئ مفتاحك بتطبيق Xisaabiye Keygen الجديد.; حُذف الاسم القديم: لم يعد في التطبيق أي أثر للاسم القديم.",
+  "versionCode": 20,
+  "versionName": "1.9.4",
+  "notes": "Day by day: Every month now lists each day in one line with what you received and spent.; Day summary: Tap a day to see its full summary, like a month, with Zaad, eDahab, dollar and shilling.; That day only: Tap Received or Spent in a day to see only that day's payments. | Maalin maalin: Bil kasta hadda waxay muujisaa maalin kasta hal sadar, inta soo gashay iyo inta la isticmaalay.; Koobka maalinta: Taabo maalin si aad u aragto koobkeeda oo dhan, sida bisha, Zaad, eDahab, doollar iyo shilin.; Maalintaas oo keliya: Taabo Soo galay ama La isticmaalay si aad u aragto lacag-bixinada maalintaas oo keliya. | يومًا بيوم: كل شهر يعرض الآن كل يوم في سطر واحد بالوارد والمصروف.; ملخص اليوم: المس يومًا لترى ملخصه الكامل مثل الشهر، بزاد وإي دهب والدولار والشلن.; ذلك اليوم فقط: المس الوارد أو المصروف لترى معاملات ذلك اليوم فقط.",
   "notes_by_lang": {
-    "en": "New activation keys: Xisaabiye asks to be activated once more. Make your key with the new Xisaabiye Keygen.\nOld name removed: Nothing in the app uses the old name any more.",
-    "so": "Furayaal cusub: Xisaabiye mar kale ayuu ku weydiinayaa furaha. Ku samee Xisaabiye Keygen-ka cusub.\nMagacii hore waa la saaray: Waxba app-ka kuma jiraan magacii hore.",
-    "ar": "مفاتيح تفعيل جديدة: يطلب Xisaabiye التفعيل مرة أخرى. أنشئ مفتاحك بتطبيق Xisaabiye Keygen الجديد.\nحُذف الاسم القديم: لم يعد في التطبيق أي أثر للاسم القديم."
+    "en": "Day by day: Every month now lists each day in one line with what you received and spent.\nDay summary: Tap a day to see its full summary, like a month, with Zaad, eDahab, dollar and shilling.\nThat day only: Tap Received or Spent in a day to see only that day's payments.",
+    "so": "Maalin maalin: Bil kasta hadda waxay muujisaa maalin kasta hal sadar, inta soo gashay iyo inta la isticmaalay.\nKoobka maalinta: Taabo maalin si aad u aragto koobkeeda oo dhan, sida bisha, Zaad, eDahab, doollar iyo shilin.\nMaalintaas oo keliya: Taabo Soo galay ama La isticmaalay si aad u aragto lacag-bixinada maalintaas oo keliya.",
+    "ar": "يومًا بيوم: كل شهر يعرض الآن كل يوم في سطر واحد بالوارد والمصروف.\nملخص اليوم: المس يومًا لترى ملخصه الكامل مثل الشهر، بزاد وإي دهب والدولار والشلن.\nذلك اليوم فقط: المس الوارد أو المصروف لترى معاملات ذلك اليوم فقط."
   },
-  "sha256": "e2c309cb9ab1574136e5fc44575e8e84c39062d6b215208ffe1aaf851eec9c96"
+  "sha256": "f87c9265741d1f38fa206964a14238daf327bb15ffaefa86aa6cbadced9b9c2b"
 }
