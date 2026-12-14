@@ -1,11 +1,11 @@
 {
-  "versionCode": 29,
-  "versionName": "2.3.1",
-  "notes": "Clearer switch: On a payment, Count this payment decides whether it counts at all;  Count in my monthly limit decides whether it uses your limit. | Badhan cad: Lacag-bixinta, Xisaabi lacag-bixintan waxay go'aamisaa in la xisaabiyo iyo in kale;  Waxa lagu xisaabiyaa xadkayga waxay go'aamisaa inay xadkaaga isticmaasho. | مفتاح أوضح: في المعاملة، «احسب هذه المعاملة» يحدد هل تُحسب أصلًا، و«يُحسب ضمن حدّي الشهري» يحدد هل تستهلك حدّك.",
+  "versionCode": 30,
+  "versionName": "2.3.2",
+  "notes": "Daily summary: The 10 PM notification now starts with \"Today · Spent · Received\", without the date.; Days with no spending: The summary shows Spent $0.00 and what you received, like every other day. | Warbixinta maalinlaha: Ogeysiiska 10-ka habeennimo wuxuu hadda ku bilaabmaa \"Maanta · Kharash · Dakhli\", taariikh la'aan.; Maalmaha aan wax la bixin: Warbixintu waxay muujinaysaa Kharash $0.00 iyo inta soo gashay, sida maalin kasta. | الملخص اليومي: إشعار الساعة 10 مساءً يبدأ الآن بـ «اليوم · المصروف · الوارد» دون التاريخ.; الأيام بلا مصروف: يظهر الملخص المصروف $0.00 والوارد، مثل بقية الأيام.",
   "notes_by_lang": {
-    "en": "Clearer switch: On a payment, Count this payment decides whether it counts at all; Count in my monthly limit decides whether it uses your limit.",
-    "so": "Badhan cad: Lacag-bixinta, Xisaabi lacag-bixintan waxay go'aamisaa in la xisaabiyo iyo in kale; Waxa lagu xisaabiyaa xadkayga waxay go'aamisaa inay xadkaaga isticmaasho.",
-    "ar": "مفتاح أوضح: في المعاملة، «احسب هذه المعاملة» يحدد هل تُحسب أصلًا، و«يُحسب ضمن حدّي الشهري» يحدد هل تستهلك حدّك."
+    "en": "Daily summary: The 10 PM notification now starts with \"Today · Spent · Received\", without the date.\nDays with no spending: The summary shows Spent $0.00 and what you received, like every other day.",
+    "so": "Warbixinta maalinlaha: Ogeysiiska 10-ka habeennimo wuxuu hadda ku bilaabmaa \"Maanta · Kharash · Dakhli\", taariikh la'aan.\nMaalmaha aan wax la bixin: Warbixintu waxay muujinaysaa Kharash $0.00 iyo inta soo gashay, sida maalin kasta.",
+    "ar": "الملخص اليومي: إشعار الساعة 10 مساءً يبدأ الآن بـ «اليوم · المصروف · الوارد» دون التاريخ.\nالأيام بلا مصروف: يظهر الملخص المصروف $0.00 والوارد، مثل بقية الأيام."
   },
-  "sha256": "2d76edfa00007c2c07cf670ac01f2fecae38c59a3aa2470a284d97f5e3c4ca37"
+  "sha256": "5205f450c7e5644d56d89b0b800c1414a90dcb592031a0e4629b19da99968e56"
 }
